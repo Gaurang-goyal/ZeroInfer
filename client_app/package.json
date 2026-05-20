@@ -1,0 +1,14 @@
+{
+  "name": "zeroinfer-client",
+  "version": "1.0.0",
+  "description": "Trusted ZeroInfer client — encrypts data locally before cloud inference",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "express": "^4.19.0"
+  }
+}

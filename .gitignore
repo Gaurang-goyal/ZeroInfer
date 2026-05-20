@@ -1,0 +1,26 @@
+node_modules/
+cloud_server/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+# Environment files
+.env
+
+# Cursor
+.cursor/
+
+# Build/cache
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+
+# Model weights
+weights/*.pth
+weights/*.pt
+weights/*.ckpt
+
+# Large datasets
+datasets/
+data/
